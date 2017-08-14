@@ -1,4 +1,4 @@
-Formatting guide for `man` pages.
+Formatting guide for `man(ifest)` pages. 
 
 ## Location
 The `man` JSON file should sit in the root of your extension directory, named `man.json` or `manifest.json`.
